@@ -1,0 +1,1 @@
+{"description":"Sample security audit: intentionally vulnerable vault, exploit PoCs, and the fixed version — Solidity ^0.8.20","devDependencies":{"ethers":"^6.13.0","ganache":"^7.9.2","solc":"0.8.20"},"name":"audit-sample-vulnerable-vs-fixed","private":true,"scripts":{"test":"node test/run-tests.js"},"version":"1.0.0"}
